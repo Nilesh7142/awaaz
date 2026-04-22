@@ -1,0 +1,300 @@
+.bill-details-screen {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+/* Vote Toast */
+.vote-toast {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--vote-yes);
+  color: white;
+  padding: 12px 24px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  z-index: 1000;
+  box-shadow: var(--shadow-lg);
+}
+
+/* Header */
+.details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border-light);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--primary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.share-btn {
+  background: var(--bg-tertiary);
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.share-btn:hover {
+  background: var(--border);
+}
+
+/* Content */
+.details-content {
+  padding: 24px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.bill-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.bill-category {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--primary);
+  background: rgba(99, 102, 241, 0.1);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.bill-dot {
+  color: var(--text-tertiary);
+}
+
+.bill-date {
+  font-size: 0.9rem;
+  color: var(--text-tertiary);
+}
+
+.bill-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+}
+
+.bill-summary {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.bill-description {
+  margin-bottom: 24px;
+}
+
+.bill-description p {
+  margin-bottom: 16px;
+  line-height: 1.7;
+  color: var(--text-primary);
+}
+
+.bill-description p:empty {
+  margin-bottom: 8px;
+}
+
+/* Source Box - Official Document Link */
+.source-box {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  background: linear-gradient(135deg, #eff6ff, #dbeafe);
+  border-radius: var(--radius);
+  border-left: 4px solid var(--primary);
+  margin-bottom: 32px;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.15);
+}
+
+.source-icon {
+  font-size: 1.5rem;
+  background: white;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.source-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.source-label {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.source-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 8px 12px;
+  background: white;
+  border-radius: 6px;
+  width: fit-content;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.source-link:hover {
+  background: var(--primary);
+  color: white;
+  transform: translateX(4px);
+}
+
+/* Voting Section */
+.voting-section {
+  background: var(--bg-secondary);
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  margin-bottom: 24px;
+}
+
+.voting-section h3 {
+  margin-bottom: 4px;
+}
+
+.voting-subtitle {
+  color: var(--text-tertiary);
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.vote-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.vote-btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 20px 12px;
+  border-radius: var(--radius-lg);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.vote-btn.yes {
+  background: var(--vote-yes-bg);
+  border-color: var(--vote-yes);
+  color: var(--vote-yes);
+}
+
+.vote-btn.yes:hover, .vote-btn.yes.active {
+  background: var(--vote-yes);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3);
+}
+
+.vote-btn.no {
+  background: var(--vote-no-bg);
+  border-color: var(--vote-no);
+  color: var(--vote-no);
+}
+
+.vote-btn.no:hover, .vote-btn.no.active {
+  background: var(--vote-no);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
+
+.vote-btn.neutral {
+  background: var(--vote-neutral-bg);
+  border-color: var(--vote-neutral);
+  color: var(--vote-neutral);
+}
+
+.vote-btn.neutral:hover, .vote-btn.neutral.active {
+  background: var(--vote-neutral);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+}
+
+.vote-icon {
+  font-size: 1.5rem;
+}
+
+.vote-label {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.vote-hindi {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 40px;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .details-content {
+    padding: 40px;
+  }
+  
+  .bill-title {
+    font-size: 2.25rem;
+  }
+  
+  .action-buttons {
+    flex-direction: row;
+  }
+  
+  .action-buttons .btn {
+    flex: 1;
+  }
+}
